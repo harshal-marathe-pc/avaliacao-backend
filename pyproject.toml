@@ -1,0 +1,17 @@
+[project]
+name = "avaliacao-backend"
+version = "0.1.0"
+description = "Avaliacao is a SaaS application used by companies to evaluate employee performance periodically."
+authors = [
+    {name = "Harshal Marathe",email = "harshal@phigital.care"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django (>=6.0.6,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
